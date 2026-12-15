@@ -1,4 +1,4 @@
-/-!
+/-
 CYRILUMI public standalone selection, 2026-12-15.
 Mathematical antecedent: twinheterodox, Three simplifications in the
 Alpoge-Claude argument for Dirichlet GRH, Proposition 2.1 (2026-11-21).
@@ -25,7 +25,7 @@ theorem rational_envelope_of_mean_ge {ι : Type*} (S : Finset ι) (w a : ι → 
   let μ := ∑ i ∈ S, w i * a i
   have hs : s ≤ μ := hmean
   apply le_trans _ (rational_envelope S w a hw h₁ μ sp R hsp h rfl
-    (fun i hi => (hmax i hi).trans (add_le_add_left hs sp)))
+    (fun i hi => (hmax i hi).trans (add_le_add_right hs sp)))
   exact sum_le_sum fun i hi => mul_le_mul_of_nonneg_left
     (min_le_min_right R (max_le_max_right 0 (sub_le_sub_right hs (a i)))) (hw i hi)
 

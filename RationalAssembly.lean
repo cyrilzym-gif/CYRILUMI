@@ -1,4 +1,4 @@
-/-!
+/-
 CYRILUMI public standalone selection, 2026-12-15.
 Mathematical antecedent: twinheterodox, Three simplifications in the
 Alpoge-Claude argument for Dirichlet GRH, Proposition 2.1 (2026-11-21).
