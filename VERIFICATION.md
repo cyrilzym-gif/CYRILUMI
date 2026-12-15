@@ -14,7 +14,7 @@
 Chaîne visée : `leanprover/lean4:v4.33.1`.
 Révision Mathlib : `0df444a360eaa60ab8c11dca51a86af692955474`.
 
-La configuration fixe Mathlib directement. Après résolution, conserver le `lake-manifest.json` obtenu pour figer aussi les dépendances transitives.
+La configuration fixe Mathlib directement. Le fichier `lake-manifest.json` reprend les révisions transitives du manifeste publié à cette révision exacte de Mathlib et ajoute la dépendance directe Mathlib. Le contrôle automatisé doit confirmer que Lake accepte cet assemblage.
 
 Un contrôle formel de cette sélection demande un `lake build` réussi puis la lecture des résultats de `lake env lean PrintAxioms.lean`. Les douze théorèmes affichés ne devraient dépendre que de `propext`, `Classical.choice` et `Quot.sound` (ou d’un sous-ensemble).
 
