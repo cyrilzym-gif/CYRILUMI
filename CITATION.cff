@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the CYRILUMI preprint and retain the mathematical antecedents."
+type: software
+title: "CYRILUMI: selected Lean formalisation and numerical centering modules"
+version: 0.1.0
+date-released: 2026-12-15
+authors:
+  - family-names: Szymanski
+    given-names: Cyril
+repository-code: "https://github.com/cyrilzym-gif/CYRILUMI"
+preferred-citation:
+  type: article
+  title: "Recentrage des hauteurs et affaiblissement des hypothèses dans l’argument Alpöge–Claude"
+  authors:
+    - family-names: Szymanski
+      given-names: Cyril
+  doi: "10.5281/zenodo.24564850"
+  year: 2026
+  month: 11
+  day: 27

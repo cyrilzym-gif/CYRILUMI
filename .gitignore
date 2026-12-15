@@ -1,0 +1,9 @@
+.lake/
+*.olean
+*.ilean
+*.c
+*.o
+__pycache__/
+axioms.txt
+private/
+*.zip
