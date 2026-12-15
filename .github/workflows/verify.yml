@@ -1,0 +1,28 @@
+name: Verify CYRILUMI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact rational illustrations and file integrity
+        run: python3 verify_rationals.py
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: true
+          test: false
+          lint: false
+      - name: Inspect theorem axioms
+        run: |
+          lake env lean PrintAxioms.lean | tee axioms.txt
+          python3 verify_rationals.py --axioms axioms.txt
