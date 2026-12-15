@@ -67,6 +67,6 @@ Les signalements précis, explications et relectures sont bienvenus. Merci d’i
 
 ## Références
 
-1. twinheterodox, *Three simplifications in the Alpöge–Claude argument for Dirichlet GRH*, `2, Proposition 2.1, 21 novembre 2026. https://hexagonmath.org/2611.00828v1
+1. twinheterodox, *Three simplifications in the Alpöge–Claude argument for Dirichlet GRH*, section 2, Proposition 2.1, 21 novembre 2026. https://hexagonmath.org/2611.00828v1
 2. CYRILUMI, prépublication r3, 27 novembre 2026. https://doi.org/10.5281/zenodo.24564850
 3. Les références complètes et les antériorités figurent dans les articles joints.
